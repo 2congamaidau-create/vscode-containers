@@ -308,6 +308,16 @@ func looksLikeTitle(line string) bool {
 		strings.HasPrefix(lower, "phần ") ||
 		strings.HasPrefix(lower, "muc ") ||
 		strings.HasPrefix(lower, "mục ") ||
+		strings.HasPrefix(lower, "mo dau") ||
+		strings.HasPrefix(lower, "mở đầu") ||
+		strings.HasPrefix(lower, "so lieu") ||
+		strings.HasPrefix(lower, "số liệu") ||
+		strings.HasPrefix(lower, "y kien") ||
+		strings.HasPrefix(lower, "ý kiến") ||
+		strings.HasPrefix(lower, "canh bao") ||
+		strings.HasPrefix(lower, "cảnh báo") ||
+		strings.HasPrefix(lower, "bao cao") ||
+		strings.HasPrefix(lower, "báo cáo") ||
 		strings.HasSuffix(trimmed, ":")
 }
 
