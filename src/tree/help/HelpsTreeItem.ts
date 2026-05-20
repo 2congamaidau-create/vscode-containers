@@ -31,7 +31,7 @@ export class HelpsTreeItem extends AzExtParentTreeItem {
 
     public compareChildrenImpl(item1: AzExtTreeItem, item2: AzExtTreeItem): number {
         // default sorting is based on the label which is being displayed to user.
-        // use id to control the order being dispalyed
+        // use id to control the order being displayed
         return item1.id.localeCompare(item2.id);
     }
 
